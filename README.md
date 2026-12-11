@@ -1,3 +1,13 @@
+# Data Engineering Interview — Study Resource Index
+
+A collection of interview preparation material covering data platforms and engineering technologies. This is a learning resource rather than an original deployed system; the existing question collection and source links are preserved.
+
+## How to use
+
+Start with the [full question index](content/full.md), then study database design, distributed processing, orchestration and platform-specific topics using the linked sections below. Practice explaining trade-offs and implementing small examples rather than memorizing answers.
+
+---
+
 <h1 align="center">More than 2000+ questions for preparing a Data Engineer interview.</h1>
 <h2 align="center"><a href="./content/full.md">Full list of questions</a></h2>
 <h1 align="center">Interview questions for Data Engineer</h1>
